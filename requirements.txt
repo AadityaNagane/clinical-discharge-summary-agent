@@ -1,0 +1,28 @@
+#  Web Server 
+fastapi>=0.111.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9      # Required for FastAPI file upload endpoints
+flask>=2.3.0                  # Flask server for remote MedGemma deployment
+
+#  PDF Parsing (minimal, pypdf only for basic text extraction)
+pypdf>=4.2.0                  # PDF text layer extraction
+Pillow>=10.0.0                # Image handling for MedGemma vision tasks
+
+#  Local LLM & Transformers 
+transformers>=4.40.0          # MedGemma model inference
+torch>=2.2.0                  # PyTorch backend for transformers
+
+#  LLM API Communication 
+requests>=2.31.0              # HTTP calls to remote services and Flask APIs
+
+#  Data Validation & Metrics 
+pydantic>=2.0.0               # Schema validation for agent outputs
+Levenshtein>=0.20.9           # Edit-distance metric for learning loop
+
+#  Visualisation 
+matplotlib>=3.7.1             # Learning curve plots
+numpy>=1.23.0                 # Numerical operations
+
+#  Environment & Config 
+python-dotenv>=1.0.1          # .env file loading for API keys
+
